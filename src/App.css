@@ -1,0 +1,14 @@
+/* Only set box-sizing globally. Avoid resetting padding globally because that can
+   override utility classes (e.g. Tailwind's `px-6`, `py-5`) when this file is
+   imported after Tailwind's CSS. */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Reset margins on root elements, but don't reset padding globally. */
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
